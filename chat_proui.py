@@ -18,7 +18,7 @@ class MainWindow(CTk):
         super().__init__()
         self.geometry('400x300')
         self.title('Chat client')
-        self.username = "Sasha"
+        self.username = "Dmytro"
         self.menu_width = 30
 
 
